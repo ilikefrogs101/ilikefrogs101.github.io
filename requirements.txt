@@ -1,2 +1,6 @@
 PyYAML
 Jinja2
+minify-html
+rcssmin
+rjsmin
+

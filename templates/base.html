@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width" />
+        <link rel="stylesheet" href="{{ get_url(path='styles/styles.css') }}">
+        <link rel="icon" href="{{ get_url(path='images/favicon.svg') }}">
+        <title>ilikefrogs101 — {% block title %}{% endblock %}</title>
+    </head>
+    <body>
+        <main>
+            {% include "partials/navbar.html" %}
+            {% block content %}
+            {% endblock content %}
+        </main>
+    </body>
+</html>

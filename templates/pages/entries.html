@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }}{% endblock %}
+{% block content %}
+    {% set entries = load_data(path="data/" ~ page.extra.data) %}
+    {% for entry in entries %}
+        <details class="entry">
+            <summary>
+                <b>{{ entry.name }}</b>
+            </summary>
+            <p>{{ entry.description }}</p>
+            {% for link in entry.links or [] %}
+                <a href="{{ link.url }}" class="link">{{ link.name }}</a>
+                <br>
+            {% endfor %}
+        </details>
+    {% endfor %}
+{% endblock content %}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>{{ page.title }}</h1>
+    <p><b> {{ page.authors | join(sep=", ") }} </b></p>
+    <p><b>Published:</b> {{ page.date }}</p>
+    <p><b>Last Updated:</b> {{ page.updated }}</p>
+    {{ page.content | safe }}
+    <a href="{{ get_url(path='/blog/') }}"class="link">BACK</a>
+{% endblock content %}

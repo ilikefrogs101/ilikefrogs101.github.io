@@ -1,0 +1,6 @@
+<nav class="navbar">
+    {% for page in config.extra.menu %}
+        <a href="{{ get_url(path=page.url) }}"
+           class="navbar-link{% if current_path == page.url %} current-navbar-link{% endif %}">{{ page.name }}</a>
+    {% endfor %}
+</nav>

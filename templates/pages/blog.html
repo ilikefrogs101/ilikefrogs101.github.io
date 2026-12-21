@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+    <br>
+    {% for year, posts in section.pages | group_by(attribute="year") %}
+        <h1>{{ year }}</h1>
+        {% for page in section.pages %}
+            <a href="{{ page.permalink | safe }}" class="link">{{ page.date }} — {{ page.title }}</a>
+            <br>
+            <br>
+        {% endfor %}
+    {% endfor %}
+{% endblock content %}
